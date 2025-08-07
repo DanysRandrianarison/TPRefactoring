@@ -1,10 +1,6 @@
 package uit.bad;
 
-public class Femme extends Humain{
-	 private String nom;
-	    private String prenom;
-	    private int age;
-
+public class Femme extends Humain{ 
 	    public Femme(String nom, String prenom, int age) {
 	        this.nom = nom;
 	        this.prenom = prenom;
