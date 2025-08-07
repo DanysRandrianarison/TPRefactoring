@@ -1,6 +1,6 @@
 package uit.bad;
 
-public class Humain {
+public class Humain implements Consommation {
 
 	protected String nom;
 	protected String prenom;
@@ -17,10 +17,12 @@ public class Humain {
 		return nom + " " + prenom + ", âge : " + age;
 	}
 	
+	@Override
 	public void manger() {
 	    
 	}
 
+	@Override
 	public void boire() {
 	    
 	}
