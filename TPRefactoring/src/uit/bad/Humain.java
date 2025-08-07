@@ -16,6 +16,15 @@ public class Humain {
 	public String toString() {
 		return nom + " " + prenom + ", âge : " + age;
 	}
+	
+	public void manger() {
+	    
+	}
+
+	public void boire() {
+	    
+	}
+
 
 
 }

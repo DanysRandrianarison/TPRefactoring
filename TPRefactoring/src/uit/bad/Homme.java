@@ -6,5 +6,7 @@ public class Homme extends Humain {
         this.prenom = prenom;
         this.age = age;
     }
+    
+   
 }
 
