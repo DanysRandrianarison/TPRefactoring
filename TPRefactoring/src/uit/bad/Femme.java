@@ -6,5 +6,11 @@ public class Femme extends Humain{
 	        this.prenom = prenom;
 	        this.age = age;
 	    }
+	    
+	    public static void main(String[] args) {
+	        Homme h = new Homme("Randrianarison", "Stephano", 24);
+	        Femme f = new Femme("Fitiavana", "Fenosoa", 22);
+	        f.ami(h);
+	    }
 
 }
