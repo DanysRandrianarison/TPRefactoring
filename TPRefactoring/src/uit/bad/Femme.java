@@ -12,5 +12,13 @@ public class Femme extends Humain{
 	        Femme f = new Femme("Fitiavana", "Fenosoa", 22);
 	        f.ami(h);
 	    }
+	    
+	    public void ami(Humain h, int duree) {
+	        System.out.println(this.nom + " est ami avec " + h.nom + " pendant " + duree + " jours.");
+	    }
+	    
+	    public void ami(Humain h) {
+	        ami(h, 100);
+	    }
 
 }
