@@ -7,7 +7,12 @@ public class Humain {
 	protected int age;
 	
 	public void details() {
-	    System.out.println(nom + " " + prenom + ", âge : " + age);
+	    System.out.println(toString());
+	}
+
+	@Override
+	public String toString() {
+		return nom + " " + prenom + ", âge : " + age;
 	}
 
 
